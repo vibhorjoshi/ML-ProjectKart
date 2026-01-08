@@ -1,4 +1,4 @@
-﻿astroid==2.4.2
+astroid==2.4.2
 certifi==2020.12.5
 chardet==4.0.0
 click==7.1.2
@@ -33,6 +33,6 @@ sklearn==0.0
 threadpoolctl==2.1.0
 toml==0.10.2
 urllib3==1.26.2
-Werkzeug==1.0.1
+Werkzeug==3.1.5
 wincertstore==0.2
 wrapt==1.12.1
